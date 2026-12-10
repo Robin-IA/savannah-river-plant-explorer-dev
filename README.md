@@ -8,6 +8,20 @@ from government resources held in Democracy's Library, the Wayback Machine
 and Internet Archive collections, with every source labeled by where it is
 held.**
 
+**This is the development repository.** The story source (`content/`), the
+build scripts (`build/`), research notes and the design/security/accessibility
+check reports live only here. The published website — the pages, scripts,
+styles, images, `data/` and the two ebooks, with nothing else — lives in
+[`Robin-IA/savannah-river-plant-story`](https://github.com/Robin-IA/savannah-river-plant-story)
+and its mirrors,
+[`Robin-IA/Explorer-Atomic-History-SRS-Story`](https://github.com/Robin-IA/Explorer-Atomic-History-SRS-Story)
+and
+[`internetarchivecanada/Explorer-Atomic-History-SRS-Story`](https://github.com/internetarchivecanada/Explorer-Atomic-History-SRS-Story)
+(whose GitHub Pages serves the live site). After a change here that touches
+a published file, copy the rebuilt pages/scripts/styles/images/`data/`/`books/`
+across to those three repos and push — there is no publish script for this
+yet, it's done by hand.
+
 ## What it does
 
 Six pages, under a banner with the Internet Archive and Democracy's Library
@@ -174,12 +188,27 @@ Robin Fay, Project Manager, Digital Collections, Democracy's Library, with
 searching, drafted the story and wrote the code. Each commit names Claude as
 co-author.
 
-Feedback? Email info@archive.org with the subject
-*Democracy's Library Explorer*.
+Feedback on the story? Email info@archive.org with the subject
+*Democracy's Library Explorer*. Want to collaborate on the project, report a
+bug, or ask a question about the code? Open an issue here — Robin Fay
+maintains this repository.
 
-## Source and mirror
+## Source and published repositories
 
-Developed at `Robin-IA/savannah-river-plant-explorer`; published from the
-public mirror `internetarchivecanada/Explorer-Atomic-History-SRS-Story`,
-whose GitHub Pages serves the site. Changes go to the source through pull
-requests, and merged `main` is pushed to the mirror.
+Developed here, at `Robin-IA/savannah-river-plant-explorer-dev` (renamed
+from `savannah-river-plant-explorer` on 2026-12-10, when the published
+website split out into its own repositories, below). Changes go through
+pull requests; merging is Robin's call.
+
+The website-only files — everything the published site needs and nothing
+else — are copied by hand to three repositories after a publishing change:
+
+| Repository | What it is |
+| --- | --- |
+| [`Robin-IA/savannah-river-plant-story`](https://github.com/Robin-IA/savannah-river-plant-story) | Robin-IA's copy of the published website |
+| [`Robin-IA/Explorer-Atomic-History-SRS-Story`](https://github.com/Robin-IA/Explorer-Atomic-History-SRS-Story) | A second Robin-IA mirror, matching the IAC repo's name |
+| [`internetarchivecanada/Explorer-Atomic-History-SRS-Story`](https://github.com/internetarchivecanada/Explorer-Atomic-History-SRS-Story) | The live mirror — its GitHub Pages serves the site at the linked URL above |
+
+All three stay public for now; the explorer is not yet moving to the
+wayback-labs Mac Studio deployment (that pattern uses private repos, which
+conflicts with a GitHub Pages site).
